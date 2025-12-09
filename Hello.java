@@ -1,5 +1,5 @@
 public class Hello {
     public static void main(String[] args) {
-        System.out.println("Halo dari Latihan Git!"); 
+        System.out.println("Halo dari Program Java Pertamaku!");
     }
 }
